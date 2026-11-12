@@ -42,8 +42,8 @@ weight = 20
   variables, Cauchy-Riemann equations with compact support, Hartogs' Kugelsatz
 - _11 November 2026_: Regular functions, implicit function theorem, removable
   singularities, Riemann extension theorem, local rings.
-
-<!-- - _12 November 2026_ -->
+- _12 November 2026_: Weierstrass Preparations and Division theorems,
+  $mathcal(O)$ is UFD and Neotherian, some examples.
 
 Here is a draft of the [_Notes_](./scv-draft.pdf)
 {{% notice note "Maintainer's Note" %}}
