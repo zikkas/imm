@@ -2,7 +2,6 @@ baseURL = "https://zikkas.github.io/imm/"
 locale = "en-us"
 title = "IMM 2025 Hub"
 theme = "github.com/McShelby/hugo-theme-relearn"
-enableGitInfo = true
 ignoreFiles = ["\\.tex$", "\\.aux$", "\\.log$", "\\.out$", "\\.toc$"]
 
 [taxonomies]

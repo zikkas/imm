@@ -45,7 +45,13 @@ weight = 20
 - _12 November 2026_: Weierstrass Preparations and Division theorems,
   $mathcal(O)$ is UFD and Neotherian, some examples.
 
-Here is a draft of the [_Notes_](./scv-draft.pdf)
+### Prof. François Berteloot
+
+- _6 December 2026_: Summary for what is done so far, Introduction to Hörmander
+  $L^2$ Theory.
+
+Here is a draft of the [_Notes_](./scv-draft.pdf) (last updated: 6th of
+December 2026)
 {{% notice note "Maintainer's Note" %}}
 **This is an individual initiative.**
 
