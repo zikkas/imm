@@ -49,10 +49,15 @@ weight = 20
 
 - _6 December 2026_: Summary for what is done so far, Introduction to Hörmander
   $L^2$ Theory.
-- _7 December 2026_: The $\overline\partial$ equations, the 3-weights methods, computations of the adjoint, regularisation.
-- _9 December 2026_: Formal adjoint of $- \partial / \partial \overline{z}_j$ and the levi form, role of pseudoconvexity and the exactness of $\overline{\partial}$.
+- _7 December 2026_: The $\overline\partial$ equations, the 3-weights methods,
+  computations of the adjoint, regularisation.
+- _9 December 2026_: Formal adjoint of $- \partial / \partial \overline{z}_j$
+  and the levi form, role of pseudoconvexity and the exactness of
+  $\overline{\partial}$.
+- _10 December 2026_: Proving the equivalence between pseudoconvexity and domain
+  of holomorphy, some applications
 
-Here is a draft of the [_Notes_](./scv-draft.pdf) (last updated: 9th of
+Here is a draft of the [_Notes_](./scv-draft.pdf) (last updated: 10th of
 December 2026)
 {{% notice note "Maintainer's Note" %}}
 **This is an individual initiative.**
