@@ -57,7 +57,7 @@ weight = 20
 - _10 December 2026_: Proving the equivalence between pseudoconvexity and domain
   of holomorphy, some applications
 
-Here is a draft of the [_Notes_](./scv-draft.pdf) (last updated: 10th of
+Here is a draft of the [_Notes_](./scv-draft.pdf) (last updated: 11th of
 December 2026)
 {{% notice note "Maintainer's Note" %}}
 **This is an individual initiative.**
