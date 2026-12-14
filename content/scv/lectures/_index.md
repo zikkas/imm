@@ -56,8 +56,9 @@ weight = 20
   $\overline{\partial}$.
 - _10 December 2026_: Proving the equivalence between pseudoconvexity and domain
   of holomorphy, some applications
+- _13 December 2026_: Intermezzo session, Fatou-Bieberbach domains, existence and construction, Poincaré local biholomophism theorem
 
-Here is a draft of the [_Notes_](./scv-draft.pdf) (last updated: 12th of
+Here is a draft of the [_Notes_](./scv-draft.pdf) (last updated: 14th of
 December 2026)
 {{% notice note "Maintainer's Note" %}}
 **This is an individual initiative.**
