@@ -60,7 +60,7 @@ weight = 20
   and construction, Poincaré local biholomophism theorem
 - _16 December 2026_: Holomorphic mappings and one-to-one holomorphic mappings.
 
-Here is a draft of the [_Notes_](./scv-draft.pdf) (last updated: 26th of
+Here is a draft of the [_Notes_](./scv-draft.pdf) (last updated: 30th of
 December 2026)
 {{% notice note "Maintainer's Note" %}}
 **This is an individual initiative.**
